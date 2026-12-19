@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="258" viewBox="0 0 920 258" role="img" aria-labelledby="title desc" font-family="Arial, Meiryo, Yu Gothic, sans-serif">
+  <title id="title">GitHubのIssueから候補リストへ</title>
+  <desc id="desc">ラベルに合うIssueを収集し、採点と既存PRの確認を経て、判定をSQLiteとMarkdownに保存します。</desc>
+  <rect x="0" y="0" width="920" height="258" rx="19" fill="#f5f9fd" stroke="none"/>
+  <circle cx="162" cy="89" r="70" fill="#e1edfc" stroke="none" stroke-width="2"/>
+  <circle cx="75" cy="44" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="75" cy="54" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="75" cy="64" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="65" cy="44" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="65" cy="54" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="65" cy="64" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="55" cy="44" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="55" cy="54" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="55" cy="64" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="249" cy="44" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="249" cy="54" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="249" cy="64" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="259" cy="44" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="259" cy="54" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="259" cy="64" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="269" cy="44" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="269" cy="54" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="269" cy="64" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="460" cy="89" r="70" fill="#e0f4ef" stroke="none" stroke-width="2"/>
+  <circle cx="373" cy="44" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="373" cy="54" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="373" cy="64" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="363" cy="44" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="363" cy="54" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="363" cy="64" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="353" cy="44" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="353" cy="54" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="353" cy="64" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="547" cy="44" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="547" cy="54" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="547" cy="64" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="557" cy="44" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="557" cy="54" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="557" cy="64" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="567" cy="44" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="567" cy="54" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="567" cy="64" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="758" cy="89" r="70" fill="#e1edfc" stroke="none" stroke-width="2"/>
+  <circle cx="671" cy="44" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="671" cy="54" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="671" cy="64" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="661" cy="44" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="661" cy="54" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="661" cy="64" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="651" cy="44" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="651" cy="54" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="651" cy="64" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="845" cy="44" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="845" cy="54" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="845" cy="64" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="855" cy="44" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="855" cy="54" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="855" cy="64" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="865" cy="44" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="865" cy="54" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <circle cx="865" cy="64" r="1.6" fill="#acc4d8" stroke="none" stroke-width="2"/>
+  <rect x="72" y="37" width="158" height="32" rx="8" fill="#cbdced" stroke="none"/>
+  <rect x="71" y="34" width="158" height="32" rx="8" fill="#ffffff" stroke="#c4d5e5"/>
+  <circle cx="88" cy="50" r="8" fill="#ffffff" stroke="#1853a0" stroke-width="2.5"/>
+  <circle cx="88" cy="50" r="3" fill="#1853a0" stroke="none" stroke-width="2"/>
+  <rect x="106" y="47" width="101" height="6" rx="3" fill="#1853a0" stroke="none"/>
+  <rect x="96" y="76" width="158" height="32" rx="8" fill="#cbdced" stroke="none"/>
+  <rect x="95" y="73" width="158" height="32" rx="8" fill="#ffffff" stroke="#c4d5e5"/>
+  <circle cx="112" cy="89" r="8" fill="#ffffff" stroke="#006751" stroke-width="2.5"/>
+  <circle cx="112" cy="89" r="3" fill="#006751" stroke="none" stroke-width="2"/>
+  <rect x="130" y="86" width="79" height="6" rx="3" fill="#006751" stroke="none"/>
+  <rect x="72" y="115" width="158" height="32" rx="8" fill="#cbdced" stroke="none"/>
+  <rect x="71" y="112" width="158" height="32" rx="8" fill="#ffffff" stroke="#c4d5e5"/>
+  <circle cx="88" cy="128" r="8" fill="#ffffff" stroke="#90420a" stroke-width="2.5"/>
+  <circle cx="88" cy="128" r="3" fill="#90420a" stroke="none" stroke-width="2"/>
+  <rect x="106" y="125" width="92" height="6" rx="3" fill="#90420a" stroke="none"/>
+  <path d="M283 92h50m-8 -7 8 7 -8 7" fill="none" stroke="#496680" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M587 92h50m-8 -7 8 7 -8 7" fill="none" stroke="#496680" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="390" y="35" width="132" height="111" rx="12" fill="#ffffff" stroke="#98bfb9"/>
+  <path d="M410 61H502" fill="none" stroke="#b4d6cd" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M410 61H444" fill="none" stroke="#006751" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="444" cy="61" r="8" fill="#ffffff" stroke="#006751" stroke-width="3"/>
+  <path d="M410 90H502" fill="none" stroke="#b4d6cd" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M410 90H482" fill="none" stroke="#006751" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="482" cy="90" r="8" fill="#ffffff" stroke="#006751" stroke-width="3"/>
+  <path d="M410 119H502" fill="none" stroke="#b4d6cd" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M410 119H429" fill="none" stroke="#006751" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="429" cy="119" r="8" fill="#ffffff" stroke="#006751" stroke-width="3"/>
+  <circle cx="514" cy="129" r="25" fill="#006751" stroke="#ffffff" stroke-width="4"/>
+  <path d="M503 129l8 8 15 -17" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="698" y="36" width="120" height="124" rx="10" fill="#bfd3e8" stroke="none"/>
+  <rect x="706" y="26" width="120" height="124" rx="10" fill="#ffffff" stroke="#a9c4de"/>
+  <path d="M726 47h56" fill="none" stroke="#1853a0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="722" y="65" width="16" height="16" rx="4" fill="#d2f2e6" stroke="none"/>
+  <path d="M725 73l4 4 6 -8" fill="none" stroke="#006751" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="747" y="70" width="60" height="6" rx="3" fill="#547797" stroke="none"/>
+  <rect x="722" y="91" width="16" height="16" rx="4" fill="#fff1da" stroke="none"/>
+  <path d="M728 96v6m4 -6v6" fill="none" stroke="#90420a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="747" y="96" width="44" height="6" rx="3" fill="#547797" stroke="none"/>
+  <rect x="722" y="117" width="16" height="16" rx="4" fill="#d2f2e6" stroke="none"/>
+  <path d="M725 125l4 4 6 -8" fill="none" stroke="#006751" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="747" y="122" width="53" height="6" rx="3" fill="#547797" stroke="none"/>
+  <circle cx="698" cy="137" r="23" fill="#1853a0" stroke="#ffffff" stroke-width="4"/>
+  <path d="M687 130v14c0 7 22 7 22 0v-14M687 130c0 -7 22 -7 22 0s-22 7 -22 0M687 137c0 7 22 7 22 0" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="162" y="199" fill="#132e46" text-anchor="middle" font-size="23" font-weight="700">Issueを集める</text>
+  <text x="162" y="230" fill="#385369" text-anchor="middle" font-size="18" font-weight="400">対象ごとにラベルを指定</text>
+  <text x="460" y="199" fill="#132e46" text-anchor="middle" font-size="23" font-weight="700">候補を絞る</text>
+  <text x="460" y="230" fill="#385369" text-anchor="middle" font-size="18" font-weight="400">採点して既存のPRを確認</text>
+  <text x="758" y="199" fill="#132e46" text-anchor="middle" font-size="23" font-weight="700">候補と理由を読む</text>
+  <text x="758" y="230" fill="#385369" text-anchor="middle" font-size="18" font-weight="400">日報とSQLiteに保存</text>
+</svg>

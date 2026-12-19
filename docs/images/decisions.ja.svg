@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="368" viewBox="0 0 920 368" role="img" aria-labelledby="title desc" font-family="Arial, Meiryo, Yu Gothic, sans-serif">
+  <title id="title">既定のルールでの判定例</title>
+  <desc id="desc">同じ点数でも既存PRの有無で結果が変わります。中間点でLLMが未設定なら保留し、低得点なら見送ります。</desc>
+  <rect x="0" y="0" width="920" height="368" rx="19" fill="#f5f9fd" stroke="none"/>
+  <text x="96" y="37" fill="#385369" text-anchor="middle" font-size="19" font-weight="700">スコア</text>
+  <text x="414" y="37" fill="#385369" text-anchor="middle" font-size="19" font-weight="700">判定の流れ</text>
+  <text x="785" y="37" fill="#385369" text-anchor="middle" font-size="19" font-weight="700">保存する結果</text>
+  <rect x="20" y="52" width="880" height="57" rx="10" fill="#ffffff" stroke="#c4d5e5"/>
+  <rect x="31" y="59" width="130" height="43" rx="8" fill="#d9f4e9" stroke="none"/>
+  <text x="96" y="88" fill="#006751" text-anchor="middle" font-size="22" font-weight="700">0.70</text>
+  <path d="M177 81h26m-8 -7 8 7 -8 7" fill="none" stroke="#496680" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="414" y="87" fill="#132e46" text-anchor="middle" font-size="19" font-weight="400">対応するPRなし</text>
+  <path d="M625 81h26m-8 -7 8 7 -8 7" fill="none" stroke="#496680" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="666" y="59" width="222" height="43" rx="8" fill="#d9f4e9" stroke="none"/>
+  <text x="777" y="87" fill="#006751" text-anchor="middle" font-size="19" font-weight="700">candidate</text>
+  <rect x="20" y="117" width="880" height="57" rx="10" fill="#ffffff" stroke="#c4d5e5"/>
+  <rect x="31" y="124" width="130" height="43" rx="8" fill="#dfecff" stroke="none"/>
+  <text x="96" y="153" fill="#1853a0" text-anchor="middle" font-size="22" font-weight="700">0.70</text>
+  <path d="M177 146h26m-8 -7 8 7 -8 7" fill="none" stroke="#496680" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="414" y="152" fill="#132e46" text-anchor="middle" font-size="19" font-weight="400">対応するPRがすでにある</text>
+  <path d="M625 146h26m-8 -7 8 7 -8 7" fill="none" stroke="#496680" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="666" y="124" width="222" height="43" rx="8" fill="#dfecff" stroke="none"/>
+  <text x="777" y="152" fill="#1853a0" text-anchor="middle" font-size="19" font-weight="700">skipped_duplicate</text>
+  <rect x="20" y="182" width="880" height="57" rx="10" fill="#ffffff" stroke="#c4d5e5"/>
+  <rect x="31" y="189" width="130" height="43" rx="8" fill="#ffefd8" stroke="none"/>
+  <text x="96" y="218" fill="#90420a" text-anchor="middle" font-size="22" font-weight="700">0.50</text>
+  <path d="M177 211h26m-8 -7 8 7 -8 7" fill="none" stroke="#496680" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="414" y="217" fill="#132e46" text-anchor="middle" font-size="19" font-weight="400">判定にLLMが必要だが未設定</text>
+  <path d="M625 211h26m-8 -7 8 7 -8 7" fill="none" stroke="#496680" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="666" y="189" width="222" height="43" rx="8" fill="#ffefd8" stroke="none"/>
+  <text x="777" y="217" fill="#90420a" text-anchor="middle" font-size="19" font-weight="700">pending_llm</text>
+  <rect x="20" y="247" width="880" height="57" rx="10" fill="#ffffff" stroke="#c4d5e5"/>
+  <rect x="31" y="254" width="130" height="43" rx="8" fill="#e5edf4" stroke="none"/>
+  <text x="96" y="283" fill="#385369" text-anchor="middle" font-size="22" font-weight="700">0.30</text>
+  <path d="M177 276h26m-8 -7 8 7 -8 7" fill="none" stroke="#496680" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="414" y="282" fill="#132e46" text-anchor="middle" font-size="19" font-weight="400">基準未満のためLLMを呼ばず終了</text>
+  <path d="M625 276h26m-8 -7 8 7 -8 7" fill="none" stroke="#496680" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="666" y="254" width="222" height="43" rx="8" fill="#e5edf4" stroke="none"/>
+  <text x="777" y="282" fill="#385369" text-anchor="middle" font-size="19" font-weight="700">skipped_low_score</text>
+  <text x="460" y="344" fill="#385369" text-anchor="middle" font-size="18" font-weight="400">スコアは説明用の例です。収集処理がPRを作成することはありません。</text>
+</svg>
